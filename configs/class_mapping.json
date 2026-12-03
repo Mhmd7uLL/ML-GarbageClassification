@@ -1,0 +1,21 @@
+{
+    "class_mapping": {
+        "biological": "organik",
+        "battery": "B3",
+        "glass": "anorganik_daur_ulang",
+        "cardboard": "anorganik_daur_ulang",
+        "paper": "anorganik_daur_ulang",
+        "plastic": "anorganik_daur_ulang",
+        "metal": "anorganik_daur_ulang",
+        "clothes": "anorganik_lainnya",
+        "shoes": "anorganik_lainnya",
+        "trash": "residu"
+    },
+    "class_order": [
+        "organik",
+        "B3",
+        "anorganik_daur_ulang",
+        "anorganik_lainnya",
+        "residu"
+    ]
+}
