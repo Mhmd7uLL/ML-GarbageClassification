@@ -1,0 +1,5 @@
+variant,size_MB,latency_ms,agreement_with_keras,mean_abs_prob_diff,fps
+fp32,8.91,15.1,1.0,0.0,66.2
+fp16,4.52,8.1,1.0,0.00023,123.5
+dynamic,2.53,23.1,1.0,0.00249,43.3
+int8,2.74,11.2,0.9867,0.00661,89.3
