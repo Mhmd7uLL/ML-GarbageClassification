@@ -1,0 +1,16 @@
+{
+  "model": "mobilenetv2",
+  "tflite_variant": "fp16",
+  "quick_test": false,
+  "val_macro_f1": 0.9556602419022837,
+  "test_keras": {
+    "accuracy": 0.9780945757997218,
+    "macro_f1": 0.9620800054805521
+  },
+  "test_tflite": {
+    "accuracy": 0.9773991655076495,
+    "macro_f1": 0.9607159486430348
+  },
+  "latency_ms_cpu_colab": 8.1,
+  "size_MB": 4.52
+}
