@@ -52,7 +52,7 @@ MAPPING_PATH = Path(
 )
 SR_MODEL_DIR = ROOT_DIR / "models" / "sr"
 INPUT_SIZE = (224, 224)
-CHOSEN_SR = {2: "fsrcnn", 3: "fsrcnn", 4: "espcn"}
+CHOSEN_SR = {2: "espcn", 3: "fsrcnn", 4: "espcn"}
 SR_CACHE: dict[tuple[str, int], Any] = {}
 
 SUGGESTIONS = {
